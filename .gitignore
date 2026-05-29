@@ -1,0 +1,38 @@
+# Flutter
+.dart_tool/
+build/
+.pub/
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.fvm/
+*.lock
+*.g.dart
+
+# Android
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/app/.cxx/
+
+# iOS
+ios/.symlinks/
+ios/Pods/
+ios/Podfile.lock
+
+# Web
+web/index.html
+*.js.deps
+*.js.map
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+.DS_Store
+
+# Keys y configuraciones sensibles
+lib/config/api_config.dart
